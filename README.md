@@ -31,6 +31,10 @@ A Windows desktop utility for managing apps and keeping an eye on your system, a
 2. Extract the files if you downloaded a ZIP.
 3. Open the project folder.
 4. Run `Run-WindowsUtilityPro.bat`.
+# Alternatively
+
+1. Run PowerShell as admin
+2. Run `irm https://raw.githubusercontent.com/Tang-Fish/Windows-Utility-Pro/main/install.ps1 | iex`
 
 You can also launch it directly from PowerShell:
 
