@@ -36,29 +36,6 @@ You can also launch it directly from PowerShell:
 
 .\WindowsUtilityPro.ps1
 
-## Project Structure
-
-WindowsUtilityPro/
-│
-├── WindowsUtilityPro.ps1
-├── Run-WindowsUtilityPro.bat
-│
-├── Modules/
-│   ├── Navigation.ps1
-│   ├── Controls.ps1
-│   ├── Theme.ps1
-│   ├── Settings.ps1
-│   └── ...
-│
-├── Screens/
-│   ├── Dashboard.ps1
-│   ├── AppInstaller.ps1
-│   ├── Updates.ps1
-│   ├── Uninstaller.ps1
-│   └── ...
-│
-└── README.md
-
 ## Notes
 
 - Some features require administrator permissions.
